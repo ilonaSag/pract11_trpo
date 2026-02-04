@@ -1,0 +1,745 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\\u0422\u0420\u041F\u041E\\pract8_9_10_trpo-main\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{E118B50C-2E2A-4205-8A5E-C3FB9EE7B2BF}|pract8_trpo.csproj|d:\\\u0442\u0440\u043F\u043E\\pract8_9_10_trpo-main\\loginpage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E118B50C-2E2A-4205-8A5E-C3FB9EE7B2BF}|pract8_trpo.csproj|solutionrelative:loginpage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E118B50C-2E2A-4205-8A5E-C3FB9EE7B2BF}|pract8_trpo.csproj|d:\\\u0442\u0440\u043F\u043E\\pract8_9_10_trpo-main\\editpacient.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{E118B50C-2E2A-4205-8A5E-C3FB9EE7B2BF}|pract8_trpo.csproj|solutionrelative:editpacient.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E118B50C-2E2A-4205-8A5E-C3FB9EE7B2BF}|pract8_trpo.csproj|d:\\\u0442\u0440\u043F\u043E\\pract8_9_10_trpo-main\\loginpage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{E118B50C-2E2A-4205-8A5E-C3FB9EE7B2BF}|pract8_trpo.csproj|solutionrelative:loginpage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E118B50C-2E2A-4205-8A5E-C3FB9EE7B2BF}|pract8_trpo.csproj|d:\\\u0442\u0440\u043F\u043E\\pract8_9_10_trpo-main\\mainpage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{E118B50C-2E2A-4205-8A5E-C3FB9EE7B2BF}|pract8_trpo.csproj|solutionrelative:mainpage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E118B50C-2E2A-4205-8A5E-C3FB9EE7B2BF}|pract8_trpo.csproj|d:\\\u0442\u0440\u043F\u043E\\pract8_9_10_trpo-main\\regpanel.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{E118B50C-2E2A-4205-8A5E-C3FB9EE7B2BF}|pract8_trpo.csproj|solutionrelative:regpanel.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E118B50C-2E2A-4205-8A5E-C3FB9EE7B2BF}|pract8_trpo.csproj|d:\\\u0442\u0440\u043F\u043E\\pract8_9_10_trpo-main\\priempage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{E118B50C-2E2A-4205-8A5E-C3FB9EE7B2BF}|pract8_trpo.csproj|solutionrelative:priempage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E118B50C-2E2A-4205-8A5E-C3FB9EE7B2BF}|pract8_trpo.csproj|d:\\\u0442\u0440\u043F\u043E\\pract8_9_10_trpo-main\\mainwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{E118B50C-2E2A-4205-8A5E-C3FB9EE7B2BF}|pract8_trpo.csproj|solutionrelative:mainwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E118B50C-2E2A-4205-8A5E-C3FB9EE7B2BF}|pract8_trpo.csproj|d:\\\u0442\u0440\u043F\u043E\\pract8_9_10_trpo-main\\style\\theme\\dark.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{E118B50C-2E2A-4205-8A5E-C3FB9EE7B2BF}|pract8_trpo.csproj|solutionrelative:style\\theme\\dark.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E118B50C-2E2A-4205-8A5E-C3FB9EE7B2BF}|pract8_trpo.csproj|d:\\\u0442\u0440\u043F\u043E\\pract8_9_10_trpo-main\\style\\theme\\color.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{E118B50C-2E2A-4205-8A5E-C3FB9EE7B2BF}|pract8_trpo.csproj|solutionrelative:style\\theme\\color.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E118B50C-2E2A-4205-8A5E-C3FB9EE7B2BF}|pract8_trpo.csproj|d:\\\u0442\u0440\u043F\u043E\\pract8_9_10_trpo-main\\validation\\nameval.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E118B50C-2E2A-4205-8A5E-C3FB9EE7B2BF}|pract8_trpo.csproj|solutionrelative:validation\\nameval.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E118B50C-2E2A-4205-8A5E-C3FB9EE7B2BF}|pract8_trpo.csproj|d:\\\u0442\u0440\u043F\u043E\\pract8_9_10_trpo-main\\priempage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E118B50C-2E2A-4205-8A5E-C3FB9EE7B2BF}|pract8_trpo.csproj|solutionrelative:priempage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E118B50C-2E2A-4205-8A5E-C3FB9EE7B2BF}|pract8_trpo.csproj|d:\\\u0442\u0440\u043F\u043E\\pract8_9_10_trpo-main\\app.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{E118B50C-2E2A-4205-8A5E-C3FB9EE7B2BF}|pract8_trpo.csproj|solutionrelative:app.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E118B50C-2E2A-4205-8A5E-C3FB9EE7B2BF}|pract8_trpo.csproj|d:\\\u0442\u0440\u043F\u043E\\pract8_9_10_trpo-main\\regpanel.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E118B50C-2E2A-4205-8A5E-C3FB9EE7B2BF}|pract8_trpo.csproj|solutionrelative:regpanel.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E118B50C-2E2A-4205-8A5E-C3FB9EE7B2BF}|pract8_trpo.csproj|d:\\\u0442\u0440\u043F\u043E\\pract8_9_10_trpo-main\\style\\ui\\elements.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{E118B50C-2E2A-4205-8A5E-C3FB9EE7B2BF}|pract8_trpo.csproj|solutionrelative:style\\ui\\elements.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E118B50C-2E2A-4205-8A5E-C3FB9EE7B2BF}|pract8_trpo.csproj|d:\\\u0442\u0440\u043F\u043E\\pract8_9_10_trpo-main\\validation\\idval.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E118B50C-2E2A-4205-8A5E-C3FB9EE7B2BF}|pract8_trpo.csproj|solutionrelative:validation\\idval.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E118B50C-2E2A-4205-8A5E-C3FB9EE7B2BF}|pract8_trpo.csproj|d:\\\u0442\u0440\u043F\u043E\\pract8_9_10_trpo-main\\style\\ui\\datepickers.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{E118B50C-2E2A-4205-8A5E-C3FB9EE7B2BF}|pract8_trpo.csproj|solutionrelative:style\\ui\\datepickers.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E118B50C-2E2A-4205-8A5E-C3FB9EE7B2BF}|pract8_trpo.csproj|d:\\\u0442\u0440\u043F\u043E\\pract8_9_10_trpo-main\\style\\ui\\textboxs.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{E118B50C-2E2A-4205-8A5E-C3FB9EE7B2BF}|pract8_trpo.csproj|solutionrelative:style\\ui\\textboxs.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E118B50C-2E2A-4205-8A5E-C3FB9EE7B2BF}|pract8_trpo.csproj|d:\\\u0442\u0440\u043F\u043E\\pract8_9_10_trpo-main\\style\\ui\\text.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{E118B50C-2E2A-4205-8A5E-C3FB9EE7B2BF}|pract8_trpo.csproj|solutionrelative:style\\ui\\text.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E118B50C-2E2A-4205-8A5E-C3FB9EE7B2BF}|pract8_trpo.csproj|d:\\\u0442\u0440\u043F\u043E\\pract8_9_10_trpo-main\\style\\ui\\layout.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{E118B50C-2E2A-4205-8A5E-C3FB9EE7B2BF}|pract8_trpo.csproj|solutionrelative:style\\ui\\layout.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E118B50C-2E2A-4205-8A5E-C3FB9EE7B2BF}|pract8_trpo.csproj|d:\\\u0442\u0440\u043F\u043E\\pract8_9_10_trpo-main\\app.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E118B50C-2E2A-4205-8A5E-C3FB9EE7B2BF}|pract8_trpo.csproj|solutionrelative:app.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E118B50C-2E2A-4205-8A5E-C3FB9EE7B2BF}|pract8_trpo.csproj|d:\\\u0442\u0440\u043F\u043E\\pract8_9_10_trpo-main\\addpacientpage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E118B50C-2E2A-4205-8A5E-C3FB9EE7B2BF}|pract8_trpo.csproj|solutionrelative:addpacientpage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E118B50C-2E2A-4205-8A5E-C3FB9EE7B2BF}|pract8_trpo.csproj|d:\\\u0442\u0440\u043F\u043E\\pract8_9_10_trpo-main\\editpacient.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E118B50C-2E2A-4205-8A5E-C3FB9EE7B2BF}|pract8_trpo.csproj|solutionrelative:editpacient.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E118B50C-2E2A-4205-8A5E-C3FB9EE7B2BF}|pract8_trpo.csproj|d:\\\u0442\u0440\u043F\u043E\\pract8_9_10_trpo-main\\addpacientpage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{E118B50C-2E2A-4205-8A5E-C3FB9EE7B2BF}|pract8_trpo.csproj|solutionrelative:addpacientpage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E118B50C-2E2A-4205-8A5E-C3FB9EE7B2BF}|pract8_trpo.csproj|d:\\\u0442\u0440\u043F\u043E\\pract8_9_10_trpo-main\\appointmentstories.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E118B50C-2E2A-4205-8A5E-C3FB9EE7B2BF}|pract8_trpo.csproj|solutionrelative:appointmentstories.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E118B50C-2E2A-4205-8A5E-C3FB9EE7B2BF}|pract8_trpo.csproj|d:\\\u0442\u0440\u043F\u043E\\pract8_9_10_trpo-main\\pacient.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E118B50C-2E2A-4205-8A5E-C3FB9EE7B2BF}|pract8_trpo.csproj|solutionrelative:pacient.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E118B50C-2E2A-4205-8A5E-C3FB9EE7B2BF}|pract8_trpo.csproj|d:\\\u0442\u0440\u043F\u043E\\pract8_9_10_trpo-main\\numberconverter.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E118B50C-2E2A-4205-8A5E-C3FB9EE7B2BF}|pract8_trpo.csproj|solutionrelative:numberconverter.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E118B50C-2E2A-4205-8A5E-C3FB9EE7B2BF}|pract8_trpo.csproj|d:\\\u0442\u0440\u043F\u043E\\pract8_9_10_trpo-main\\validation\\returnpassword.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E118B50C-2E2A-4205-8A5E-C3FB9EE7B2BF}|pract8_trpo.csproj|solutionrelative:validation\\returnpassword.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E118B50C-2E2A-4205-8A5E-C3FB9EE7B2BF}|pract8_trpo.csproj|d:\\\u0442\u0440\u043F\u043E\\pract8_9_10_trpo-main\\validation\\dateval.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E118B50C-2E2A-4205-8A5E-C3FB9EE7B2BF}|pract8_trpo.csproj|solutionrelative:validation\\dateval.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E118B50C-2E2A-4205-8A5E-C3FB9EE7B2BF}|pract8_trpo.csproj|d:\\\u0442\u0440\u043F\u043E\\pract8_9_10_trpo-main\\validation\\number.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E118B50C-2E2A-4205-8A5E-C3FB9EE7B2BF}|pract8_trpo.csproj|solutionrelative:validation\\number.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E118B50C-2E2A-4205-8A5E-C3FB9EE7B2BF}|pract8_trpo.csproj|d:\\\u0442\u0440\u043F\u043E\\pract8_9_10_trpo-main\\validation\\passwordval.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E118B50C-2E2A-4205-8A5E-C3FB9EE7B2BF}|pract8_trpo.csproj|solutionrelative:validation\\passwordval.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E118B50C-2E2A-4205-8A5E-C3FB9EE7B2BF}|pract8_trpo.csproj|d:\\\u0442\u0440\u043F\u043E\\pract8_9_10_trpo-main\\doctor.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E118B50C-2E2A-4205-8A5E-C3FB9EE7B2BF}|pract8_trpo.csproj|solutionrelative:doctor.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E118B50C-2E2A-4205-8A5E-C3FB9EE7B2BF}|pract8_trpo.csproj|d:\\\u0442\u0440\u043F\u043E\\pract8_9_10_trpo-main\\app.config||{FA3CD31E-987B-443A-9B81-186104E8DAC1}",
+      "RelativeMoniker": "D:0:0:{E118B50C-2E2A-4205-8A5E-C3FB9EE7B2BF}|pract8_trpo.csproj|solutionrelative:app.config||{FA3CD31E-987B-443A-9B81-186104E8DAC1}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E118B50C-2E2A-4205-8A5E-C3FB9EE7B2BF}|pract8_trpo.csproj|d:\\\u0442\u0440\u043F\u043E\\pract8_9_10_trpo-main\\themehelper.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E118B50C-2E2A-4205-8A5E-C3FB9EE7B2BF}|pract8_trpo.csproj|solutionrelative:themehelper.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E118B50C-2E2A-4205-8A5E-C3FB9EE7B2BF}|pract8_trpo.csproj|d:\\\u0442\u0440\u043F\u043E\\pract8_9_10_trpo-main\\mainwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E118B50C-2E2A-4205-8A5E-C3FB9EE7B2BF}|pract8_trpo.csproj|solutionrelative:mainwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E118B50C-2E2A-4205-8A5E-C3FB9EE7B2BF}|pract8_trpo.csproj|d:\\\u0442\u0440\u043F\u043E\\pract8_9_10_trpo-main\\mainpage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E118B50C-2E2A-4205-8A5E-C3FB9EE7B2BF}|pract8_trpo.csproj|solutionrelative:mainpage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E118B50C-2E2A-4205-8A5E-C3FB9EE7B2BF}|pract8_trpo.csproj|d:\\\u0442\u0440\u043F\u043E\\pract8_9_10_trpo-main\\style\\ui\\layout.xaml||{FA3CD31E-987B-443A-9B81-186104E8DAC1}",
+      "RelativeMoniker": "D:0:0:{E118B50C-2E2A-4205-8A5E-C3FB9EE7B2BF}|pract8_trpo.csproj|solutionrelative:style\\ui\\layout.xaml||{FA3CD31E-987B-443A-9B81-186104E8DAC1}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\User\\AppData\\Local\\Temp\\.vsdbgsrc\\0ca542e0e7c8dce607a9dd4474ceedbc4f8113c0955e9a3937b81450c62af28a\\DependencyObject.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E118B50C-2E2A-4205-8A5E-C3FB9EE7B2BF}|pract8_trpo.csproj|D:\\\u0422\u0420\u041F\u041E\\pract8_9_10_trpo-main\\properties\\settings.settings||{6D2695F9-5365-4A78-89ED-F205C045BFE6}",
+      "RelativeMoniker": "D:0:0:{E118B50C-2E2A-4205-8A5E-C3FB9EE7B2BF}|pract8_trpo.csproj|solutionrelative:properties\\settings.settings||{6D2695F9-5365-4A78-89ED-F205C045BFE6}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E118B50C-2E2A-4205-8A5E-C3FB9EE7B2BF}|pract8_trpo.csproj|d:\\\u0442\u0440\u043F\u043E\\pract8_9_10_trpo-main\\pract8_trpo.csproj||{04B8AB82-A572-4FEF-95CE-5222444B6B64}|",
+      "RelativeMoniker": "D:0:0:{E118B50C-2E2A-4205-8A5E-C3FB9EE7B2BF}|pract8_trpo.csproj|solutionrelative:pract8_trpo.csproj||{04B8AB82-A572-4FEF-95CE-5222444B6B64}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E118B50C-2E2A-4205-8A5E-C3FB9EE7B2BF}|pract8_trpo.csproj|d:\\\u0442\u0440\u043F\u043E\\pract8_9_10_trpo-main\\style\\theme\\dark.xaml||{FA3CD31E-987B-443A-9B81-186104E8DAC1}",
+      "RelativeMoniker": "D:0:0:{E118B50C-2E2A-4205-8A5E-C3FB9EE7B2BF}|pract8_trpo.csproj|solutionrelative:style\\theme\\dark.xaml||{FA3CD31E-987B-443A-9B81-186104E8DAC1}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E118B50C-2E2A-4205-8A5E-C3FB9EE7B2BF}|pract8_trpo.csproj|d:\\\u0442\u0440\u043F\u043E\\pract8_9_10_trpo-main\\style\\ui\\datepickers.xaml||{FA3CD31E-987B-443A-9B81-186104E8DAC1}",
+      "RelativeMoniker": "D:0:0:{E118B50C-2E2A-4205-8A5E-C3FB9EE7B2BF}|pract8_trpo.csproj|solutionrelative:style\\ui\\datepickers.xaml||{FA3CD31E-987B-443A-9B81-186104E8DAC1}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E118B50C-2E2A-4205-8A5E-C3FB9EE7B2BF}|pract8_trpo.csproj|d:\\\u0442\u0440\u043F\u043E\\pract8_9_10_trpo-main\\style\\ui\\textboxs.xaml||{FA3CD31E-987B-443A-9B81-186104E8DAC1}",
+      "RelativeMoniker": "D:0:0:{E118B50C-2E2A-4205-8A5E-C3FB9EE7B2BF}|pract8_trpo.csproj|solutionrelative:style\\ui\\textboxs.xaml||{FA3CD31E-987B-443A-9B81-186104E8DAC1}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E118B50C-2E2A-4205-8A5E-C3FB9EE7B2BF}|pract8_trpo.csproj|d:\\\u0442\u0440\u043F\u043E\\pract8_9_10_trpo-main\\style\\ui\\text.xaml||{FA3CD31E-987B-443A-9B81-186104E8DAC1}",
+      "RelativeMoniker": "D:0:0:{E118B50C-2E2A-4205-8A5E-C3FB9EE7B2BF}|pract8_trpo.csproj|solutionrelative:style\\ui\\text.xaml||{FA3CD31E-987B-443A-9B81-186104E8DAC1}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E118B50C-2E2A-4205-8A5E-C3FB9EE7B2BF}|pract8_trpo.csproj|d:\\\u0442\u0440\u043F\u043E\\pract8_9_10_trpo-main\\style\\ui\\elements.xaml||{FA3CD31E-987B-443A-9B81-186104E8DAC1}",
+      "RelativeMoniker": "D:0:0:{E118B50C-2E2A-4205-8A5E-C3FB9EE7B2BF}|pract8_trpo.csproj|solutionrelative:style\\ui\\elements.xaml||{FA3CD31E-987B-443A-9B81-186104E8DAC1}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E118B50C-2E2A-4205-8A5E-C3FB9EE7B2BF}|pract8_trpo.csproj|d:\\\u0442\u0440\u043F\u043E\\pract8_9_10_trpo-main\\style\\theme\\color.xaml||{FA3CD31E-987B-443A-9B81-186104E8DAC1}",
+      "RelativeMoniker": "D:0:0:{E118B50C-2E2A-4205-8A5E-C3FB9EE7B2BF}|pract8_trpo.csproj|solutionrelative:style\\theme\\color.xaml||{FA3CD31E-987B-443A-9B81-186104E8DAC1}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E118B50C-2E2A-4205-8A5E-C3FB9EE7B2BF}|pract8_trpo.csproj|d:\\\u0442\u0440\u043F\u043E\\pract8_9_10_trpo-main\\pract8_trpo.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{E118B50C-2E2A-4205-8A5E-C3FB9EE7B2BF}|pract8_trpo.csproj|solutionrelative:pract8_trpo.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 1,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedHeight": 11,
+          "SelectedChildIndex": 3,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{d78612c7-9962-4b83-95d9-268046dad23a}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{1c4feeaa-4718-4aa9-859d-94ce25d182ba}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{b1e99781-ab81-11d0-b683-00aa00a3ee26}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "LoginPage.xaml.cs",
+              "DocumentMoniker": "D:\\\u0422\u0420\u041F\u041E\\pract8_9_10_trpo-main\\LoginPage.xaml.cs",
+              "RelativeDocumentMoniker": "LoginPage.xaml.cs",
+              "ToolTip": "D:\\\u0422\u0420\u041F\u041E\\pract8_9_10_trpo-main\\LoginPage.xaml.cs",
+              "RelativeToolTip": "LoginPage.xaml.cs",
+              "ViewState": "AgIAAB0AAAAAAAAAAAD4vykAAAAUAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-31T07:10:43.278Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "EditPacient.xaml",
+              "DocumentMoniker": "D:\\\u0422\u0420\u041F\u041E\\pract8_9_10_trpo-main\\EditPacient.xaml",
+              "RelativeDocumentMoniker": "EditPacient.xaml",
+              "ToolTip": "D:\\\u0422\u0420\u041F\u041E\\pract8_9_10_trpo-main\\EditPacient.xaml",
+              "RelativeToolTip": "EditPacient.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-01-23T13:55:06.025Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "MainWindow.xaml",
+              "DocumentMoniker": "D:\\\u0422\u0420\u041F\u041E\\pract8_9_10_trpo-main\\MainWindow.xaml",
+              "RelativeDocumentMoniker": "MainWindow.xaml",
+              "ToolTip": "D:\\\u0422\u0420\u041F\u041E\\pract8_9_10_trpo-main\\MainWindow.xaml",
+              "RelativeToolTip": "MainWindow.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-01-23T13:55:06.007Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "MainPage.xaml",
+              "DocumentMoniker": "D:\\\u0422\u0420\u041F\u041E\\pract8_9_10_trpo-main\\MainPage.xaml",
+              "RelativeDocumentMoniker": "MainPage.xaml",
+              "ToolTip": "D:\\\u0422\u0420\u041F\u041E\\pract8_9_10_trpo-main\\MainPage.xaml",
+              "RelativeToolTip": "MainPage.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-01-23T13:55:06.014Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "PriemPage.xaml.cs",
+              "DocumentMoniker": "D:\\\u0422\u0420\u041F\u041E\\pract8_9_10_trpo-main\\PriemPage.xaml.cs",
+              "RelativeDocumentMoniker": "PriemPage.xaml.cs",
+              "ToolTip": "D:\\\u0422\u0420\u041F\u041E\\pract8_9_10_trpo-main\\PriemPage.xaml.cs",
+              "RelativeToolTip": "PriemPage.xaml.cs",
+              "ViewState": "AgIAAB0AAAAAAAAAAIAxwCkAAAAMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-23T13:55:06.001Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "LoginPage.xaml",
+              "DocumentMoniker": "D:\\\u0422\u0420\u041F\u041E\\pract8_9_10_trpo-main\\LoginPage.xaml",
+              "RelativeDocumentMoniker": "LoginPage.xaml",
+              "ToolTip": "D:\\\u0422\u0420\u041F\u041E\\pract8_9_10_trpo-main\\LoginPage.xaml",
+              "RelativeToolTip": "LoginPage.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-01-23T13:55:06.011Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "PriemPage.xaml",
+              "DocumentMoniker": "D:\\\u0422\u0420\u041F\u041E\\pract8_9_10_trpo-main\\PriemPage.xaml",
+              "RelativeDocumentMoniker": "PriemPage.xaml",
+              "ToolTip": "D:\\\u0422\u0420\u041F\u041E\\pract8_9_10_trpo-main\\PriemPage.xaml",
+              "RelativeToolTip": "PriemPage.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-01-23T13:55:06.021Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "RegPanel.xaml",
+              "DocumentMoniker": "D:\\\u0422\u0420\u041F\u041E\\pract8_9_10_trpo-main\\RegPanel.xaml",
+              "RelativeDocumentMoniker": "RegPanel.xaml",
+              "ToolTip": "D:\\\u0422\u0420\u041F\u041E\\pract8_9_10_trpo-main\\RegPanel.xaml",
+              "RelativeToolTip": "RegPanel.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-01-23T13:55:06.003Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "Dark.xaml",
+              "DocumentMoniker": "D:\\\u0422\u0420\u041F\u041E\\pract8_9_10_trpo-main\\Style\\Theme\\Dark.xaml",
+              "RelativeDocumentMoniker": "Style\\Theme\\Dark.xaml",
+              "ToolTip": "D:\\\u0422\u0420\u041F\u041E\\pract8_9_10_trpo-main\\Style\\Theme\\Dark.xaml",
+              "RelativeToolTip": "Style\\Theme\\Dark.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-01-23T13:55:06.037Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "NameVal.cs",
+              "DocumentMoniker": "D:\\\u0422\u0420\u041F\u041E\\pract8_9_10_trpo-main\\Validation\\NameVal.cs",
+              "RelativeDocumentMoniker": "Validation\\NameVal.cs",
+              "ToolTip": "D:\\\u0422\u0420\u041F\u041E\\pract8_9_10_trpo-main\\Validation\\NameVal.cs",
+              "RelativeToolTip": "Validation\\NameVal.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACIAAAAwAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-23T13:55:06.015Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "Color.xaml",
+              "DocumentMoniker": "D:\\\u0422\u0420\u041F\u041E\\pract8_9_10_trpo-main\\Style\\Theme\\Color.xaml",
+              "RelativeDocumentMoniker": "Style\\Theme\\Color.xaml",
+              "ToolTip": "D:\\\u0422\u0420\u041F\u041E\\pract8_9_10_trpo-main\\Style\\Theme\\Color.xaml",
+              "RelativeToolTip": "Style\\Theme\\Color.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-01-23T13:55:06.044Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "App.xaml",
+              "DocumentMoniker": "D:\\\u0422\u0420\u041F\u041E\\pract8_9_10_trpo-main\\App.xaml",
+              "RelativeDocumentMoniker": "App.xaml",
+              "ToolTip": "D:\\\u0422\u0420\u041F\u041E\\pract8_9_10_trpo-main\\App.xaml",
+              "RelativeToolTip": "App.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-01-23T13:55:06.028Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "RegPanel.xaml.cs",
+              "DocumentMoniker": "D:\\\u0422\u0420\u041F\u041E\\pract8_9_10_trpo-main\\RegPanel.xaml.cs",
+              "RelativeDocumentMoniker": "RegPanel.xaml.cs",
+              "ToolTip": "D:\\\u0422\u0420\u041F\u041E\\pract8_9_10_trpo-main\\RegPanel.xaml.cs",
+              "RelativeToolTip": "RegPanel.xaml.cs",
+              "ViewState": "AgIAABgAAAAAAAAAAADgvyQAAABvAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-23T13:55:05.995Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "Elements.xaml",
+              "DocumentMoniker": "D:\\\u0422\u0420\u041F\u041E\\pract8_9_10_trpo-main\\Style\\UI\\Elements.xaml",
+              "RelativeDocumentMoniker": "Style\\UI\\Elements.xaml",
+              "ToolTip": "D:\\\u0422\u0420\u041F\u041E\\pract8_9_10_trpo-main\\Style\\UI\\Elements.xaml",
+              "RelativeToolTip": "Style\\UI\\Elements.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-01-23T13:55:06.032Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "IdVal.cs",
+              "DocumentMoniker": "D:\\\u0422\u0420\u041F\u041E\\pract8_9_10_trpo-main\\Validation\\IdVal.cs",
+              "RelativeDocumentMoniker": "Validation\\IdVal.cs",
+              "ToolTip": "D:\\\u0422\u0420\u041F\u041E\\pract8_9_10_trpo-main\\Validation\\IdVal.cs",
+              "RelativeToolTip": "Validation\\IdVal.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABoAAABNAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-23T13:55:06.017Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "Layout.xaml",
+              "DocumentMoniker": "D:\\\u0422\u0420\u041F\u041E\\pract8_9_10_trpo-main\\Style\\UI\\Layout.xaml",
+              "RelativeDocumentMoniker": "Style\\UI\\Layout.xaml",
+              "ToolTip": "D:\\\u0422\u0420\u041F\u041E\\pract8_9_10_trpo-main\\Style\\UI\\Layout.xaml",
+              "RelativeToolTip": "Style\\UI\\Layout.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-01-23T13:55:06.039Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "TextBoxs.xaml",
+              "DocumentMoniker": "D:\\\u0422\u0420\u041F\u041E\\pract8_9_10_trpo-main\\Style\\UI\\TextBoxs.xaml",
+              "RelativeDocumentMoniker": "Style\\UI\\TextBoxs.xaml",
+              "ToolTip": "D:\\\u0422\u0420\u041F\u041E\\pract8_9_10_trpo-main\\Style\\UI\\TextBoxs.xaml",
+              "RelativeToolTip": "Style\\UI\\TextBoxs.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-01-23T13:55:06.035Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "Text.xaml",
+              "DocumentMoniker": "D:\\\u0422\u0420\u041F\u041E\\pract8_9_10_trpo-main\\Style\\UI\\Text.xaml",
+              "RelativeDocumentMoniker": "Style\\UI\\Text.xaml",
+              "ToolTip": "D:\\\u0422\u0420\u041F\u041E\\pract8_9_10_trpo-main\\Style\\UI\\Text.xaml",
+              "RelativeToolTip": "Style\\UI\\Text.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-01-23T13:55:06.042Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "DatePickers.xaml",
+              "DocumentMoniker": "D:\\\u0422\u0420\u041F\u041E\\pract8_9_10_trpo-main\\Style\\UI\\DatePickers.xaml",
+              "RelativeDocumentMoniker": "Style\\UI\\DatePickers.xaml",
+              "ToolTip": "D:\\\u0422\u0420\u041F\u041E\\pract8_9_10_trpo-main\\Style\\UI\\DatePickers.xaml",
+              "RelativeToolTip": "Style\\UI\\DatePickers.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-01-23T13:55:06.041Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "App.xaml.cs",
+              "DocumentMoniker": "D:\\\u0422\u0420\u041F\u041E\\pract8_9_10_trpo-main\\App.xaml.cs",
+              "RelativeDocumentMoniker": "App.xaml.cs",
+              "ToolTip": "D:\\\u0422\u0420\u041F\u041E\\pract8_9_10_trpo-main\\App.xaml.cs",
+              "RelativeToolTip": "App.xaml.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAuwAkAAAAZAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-23T13:55:06.023Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "EditPacient.xaml.cs",
+              "DocumentMoniker": "D:\\\u0422\u0420\u041F\u041E\\pract8_9_10_trpo-main\\EditPacient.xaml.cs",
+              "RelativeDocumentMoniker": "EditPacient.xaml.cs",
+              "ToolTip": "D:\\\u0422\u0420\u041F\u041E\\pract8_9_10_trpo-main\\EditPacient.xaml.cs",
+              "RelativeToolTip": "EditPacient.xaml.cs",
+              "ViewState": "AgIAAAwAAAAAAAAAAIBZwD0AAAAnAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-23T13:55:05.999Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "AddPacientPage.xaml.cs",
+              "DocumentMoniker": "D:\\\u0422\u0420\u041F\u041E\\pract8_9_10_trpo-main\\AddPacientPage.xaml.cs",
+              "RelativeDocumentMoniker": "AddPacientPage.xaml.cs",
+              "ToolTip": "D:\\\u0422\u0420\u041F\u041E\\pract8_9_10_trpo-main\\AddPacientPage.xaml.cs",
+              "RelativeToolTip": "AddPacientPage.xaml.cs",
+              "ViewState": "AgIAAB8AAAAAAAAAAAAYwCEAAAAgAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-23T13:55:05.949Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 24,
+              "Title": "Pacient.cs",
+              "DocumentMoniker": "D:\\\u0422\u0420\u041F\u041E\\pract8_9_10_trpo-main\\Pacient.cs",
+              "RelativeDocumentMoniker": "Pacient.cs",
+              "ToolTip": "D:\\\u0422\u0420\u041F\u041E\\pract8_9_10_trpo-main\\Pacient.cs",
+              "RelativeToolTip": "Pacient.cs",
+              "ViewState": "AgIAABIAAAAAAAAAAAA2wBYAAABIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-23T13:55:05.997Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "AddPacientPage.xaml",
+              "DocumentMoniker": "D:\\\u0422\u0420\u041F\u041E\\pract8_9_10_trpo-main\\AddPacientPage.xaml",
+              "RelativeDocumentMoniker": "AddPacientPage.xaml",
+              "ToolTip": "D:\\\u0422\u0420\u041F\u041E\\pract8_9_10_trpo-main\\AddPacientPage.xaml",
+              "RelativeToolTip": "AddPacientPage.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-01-23T13:55:05.993Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "AppointmentStories.cs",
+              "DocumentMoniker": "D:\\\u0422\u0420\u041F\u041E\\pract8_9_10_trpo-main\\AppointmentStories.cs",
+              "RelativeDocumentMoniker": "AppointmentStories.cs",
+              "ToolTip": "D:\\\u0422\u0420\u041F\u041E\\pract8_9_10_trpo-main\\AppointmentStories.cs",
+              "RelativeToolTip": "AppointmentStories.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-23T13:55:06.005Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 25,
+              "Title": "NumberConverter.cs",
+              "DocumentMoniker": "D:\\\u0422\u0420\u041F\u041E\\pract8_9_10_trpo-main\\NumberConverter.cs",
+              "RelativeDocumentMoniker": "NumberConverter.cs",
+              "ToolTip": "D:\\\u0422\u0420\u041F\u041E\\pract8_9_10_trpo-main\\NumberConverter.cs",
+              "RelativeToolTip": "NumberConverter.cs",
+              "ViewState": "AgIAAAQAAAAAAAAAAAAswCIAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-23T13:55:06.009Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 26,
+              "Title": "ReturnPassword.cs",
+              "DocumentMoniker": "D:\\\u0422\u0420\u041F\u041E\\pract8_9_10_trpo-main\\Validation\\ReturnPassword.cs",
+              "RelativeDocumentMoniker": "Validation\\ReturnPassword.cs",
+              "ToolTip": "D:\\\u0422\u0420\u041F\u041E\\pract8_9_10_trpo-main\\Validation\\ReturnPassword.cs",
+              "RelativeToolTip": "Validation\\ReturnPassword.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAIBJwAoAAAALAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-23T13:55:06.012Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 27,
+              "Title": "DateVal.cs",
+              "DocumentMoniker": "D:\\\u0422\u0420\u041F\u041E\\pract8_9_10_trpo-main\\Validation\\DateVal.cs",
+              "RelativeDocumentMoniker": "Validation\\DateVal.cs",
+              "ToolTip": "D:\\\u0422\u0420\u041F\u041E\\pract8_9_10_trpo-main\\Validation\\DateVal.cs",
+              "RelativeToolTip": "Validation\\DateVal.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAATAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-23T13:55:06.018Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 28,
+              "Title": "Number.cs",
+              "DocumentMoniker": "D:\\\u0422\u0420\u041F\u041E\\pract8_9_10_trpo-main\\Validation\\Number.cs",
+              "RelativeDocumentMoniker": "Validation\\Number.cs",
+              "ToolTip": "D:\\\u0422\u0420\u041F\u041E\\pract8_9_10_trpo-main\\Validation\\Number.cs",
+              "RelativeToolTip": "Validation\\Number.cs",
+              "ViewState": "AgIAAAcAAAAAAAAAAAAgwCEAAABMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-23T13:55:06.02Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 29,
+              "Title": "PasswordVal.cs",
+              "DocumentMoniker": "D:\\\u0422\u0420\u041F\u041E\\pract8_9_10_trpo-main\\Validation\\PasswordVal.cs",
+              "RelativeDocumentMoniker": "Validation\\PasswordVal.cs",
+              "ToolTip": "D:\\\u0422\u0420\u041F\u041E\\pract8_9_10_trpo-main\\Validation\\PasswordVal.cs",
+              "RelativeToolTip": "Validation\\PasswordVal.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABcAAABKAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-23T13:55:06.027Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 30,
+              "Title": "Doctor.cs",
+              "DocumentMoniker": "D:\\\u0422\u0420\u041F\u041E\\pract8_9_10_trpo-main\\Doctor.cs",
+              "RelativeDocumentMoniker": "Doctor.cs",
+              "ToolTip": "D:\\\u0422\u0420\u041F\u041E\\pract8_9_10_trpo-main\\Doctor.cs",
+              "RelativeToolTip": "Doctor.cs",
+              "ViewState": "AgIAAAQAAAAAAAAAAAASwBQAAAAeAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-23T13:55:06.03Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 31,
+              "Title": "App.config",
+              "DocumentMoniker": "D:\\\u0422\u0420\u041F\u041E\\pract8_9_10_trpo-main\\App.config",
+              "RelativeDocumentMoniker": "App.config",
+              "ToolTip": "D:\\\u0422\u0420\u041F\u041E\\pract8_9_10_trpo-main\\App.config",
+              "RelativeToolTip": "App.config",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000601|",
+              "WhenOpened": "2026-01-23T13:55:06.033Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 32,
+              "Title": "ThemeHelper.cs",
+              "DocumentMoniker": "D:\\\u0422\u0420\u041F\u041E\\pract8_9_10_trpo-main\\ThemeHelper.cs",
+              "RelativeDocumentMoniker": "ThemeHelper.cs",
+              "ToolTip": "D:\\\u0422\u0420\u041F\u041E\\pract8_9_10_trpo-main\\ThemeHelper.cs",
+              "RelativeToolTip": "ThemeHelper.cs",
+              "ViewState": "AgIAABAAAAAAAAAAAAAmwCsAAABPAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-23T13:55:06.046Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 33,
+              "Title": "MainWindow.xaml.cs",
+              "DocumentMoniker": "D:\\\u0422\u0420\u041F\u041E\\pract8_9_10_trpo-main\\MainWindow.xaml.cs",
+              "RelativeDocumentMoniker": "MainWindow.xaml.cs",
+              "ToolTip": "D:\\\u0422\u0420\u041F\u041E\\pract8_9_10_trpo-main\\MainWindow.xaml.cs",
+              "RelativeToolTip": "MainWindow.xaml.cs",
+              "ViewState": "AgIAABMAAAAAAAAAAAAIwBoAAAAhAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-23T13:55:06.048Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 34,
+              "Title": "MainPage.xaml.cs",
+              "DocumentMoniker": "D:\\\u0422\u0420\u041F\u041E\\pract8_9_10_trpo-main\\MainPage.xaml.cs",
+              "RelativeDocumentMoniker": "MainPage.xaml.cs",
+              "ToolTip": "D:\\\u0422\u0420\u041F\u041E\\pract8_9_10_trpo-main\\MainPage.xaml.cs",
+              "RelativeToolTip": "MainPage.xaml.cs",
+              "ViewState": "AgIAABYAAAAAAAAAAADgvx4AAAAfAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-23T13:55:06.049Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 35,
+              "Title": "Layout.xaml",
+              "DocumentMoniker": "D:\\\u0422\u0420\u041F\u041E\\pract8_9_10_trpo-main\\Style\\UI\\Layout.xaml",
+              "RelativeDocumentMoniker": "Style\\UI\\Layout.xaml",
+              "ToolTip": "D:\\\u0422\u0420\u041F\u041E\\pract8_9_10_trpo-main\\Style\\UI\\Layout.xaml",
+              "RelativeToolTip": "Style\\UI\\Layout.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-01-23T13:55:06.051Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 36,
+              "Title": "DependencyObject.cs",
+              "DocumentMoniker": "C:\\Users\\User\\AppData\\Local\\Temp\\.vsdbgsrc\\0ca542e0e7c8dce607a9dd4474ceedbc4f8113c0955e9a3937b81450c62af28a\\DependencyObject.cs",
+              "ToolTip": "C:\\Users\\User\\AppData\\Local\\Temp\\.vsdbgsrc\\0ca542e0e7c8dce607a9dd4474ceedbc4f8113c0955e9a3937b81450c62af28a\\DependencyObject.cs",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-23T16:27:23.538Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 39,
+              "Title": "Dark.xaml",
+              "DocumentMoniker": "D:\\\u0422\u0420\u041F\u041E\\pract8_9_10_trpo-main\\Style\\Theme\\Dark.xaml",
+              "RelativeDocumentMoniker": "Style\\Theme\\Dark.xaml",
+              "ToolTip": "D:\\\u0422\u0420\u041F\u041E\\pract8_9_10_trpo-main\\Style\\Theme\\Dark.xaml",
+              "RelativeToolTip": "Style\\Theme\\Dark.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-01-23T13:55:06.078Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 38,
+              "Title": "pract8_trpo",
+              "DocumentMoniker": "D:\\\u0422\u0420\u041F\u041E\\pract8_9_10_trpo-main\\pract8_trpo.csproj",
+              "RelativeDocumentMoniker": "pract8_trpo.csproj",
+              "ToolTip": "D:\\\u0422\u0420\u041F\u041E\\pract8_9_10_trpo-main\\pract8_trpo.csproj",
+              "RelativeToolTip": "pract8_trpo.csproj",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-01-23T13:55:06.082Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 40,
+              "Title": "DatePickers.xaml",
+              "DocumentMoniker": "D:\\\u0422\u0420\u041F\u041E\\pract8_9_10_trpo-main\\Style\\UI\\DatePickers.xaml",
+              "RelativeDocumentMoniker": "Style\\UI\\DatePickers.xaml",
+              "ToolTip": "D:\\\u0422\u0420\u041F\u041E\\pract8_9_10_trpo-main\\Style\\UI\\DatePickers.xaml",
+              "RelativeToolTip": "Style\\UI\\DatePickers.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-01-23T13:55:06.085Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 41,
+              "Title": "TextBoxs.xaml",
+              "DocumentMoniker": "D:\\\u0422\u0420\u041F\u041E\\pract8_9_10_trpo-main\\Style\\UI\\TextBoxs.xaml",
+              "RelativeDocumentMoniker": "Style\\UI\\TextBoxs.xaml",
+              "ToolTip": "D:\\\u0422\u0420\u041F\u041E\\pract8_9_10_trpo-main\\Style\\UI\\TextBoxs.xaml",
+              "RelativeToolTip": "Style\\UI\\TextBoxs.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-01-23T13:55:06.087Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 42,
+              "Title": "Text.xaml",
+              "DocumentMoniker": "D:\\\u0422\u0420\u041F\u041E\\pract8_9_10_trpo-main\\Style\\UI\\Text.xaml",
+              "RelativeDocumentMoniker": "Style\\UI\\Text.xaml",
+              "ToolTip": "D:\\\u0422\u0420\u041F\u041E\\pract8_9_10_trpo-main\\Style\\UI\\Text.xaml",
+              "RelativeToolTip": "Style\\UI\\Text.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-01-23T13:55:06.09Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 44,
+              "Title": "Color.xaml",
+              "DocumentMoniker": "D:\\\u0422\u0420\u041F\u041E\\pract8_9_10_trpo-main\\Style\\Theme\\Color.xaml",
+              "RelativeDocumentMoniker": "Style\\Theme\\Color.xaml",
+              "ToolTip": "D:\\\u0422\u0420\u041F\u041E\\pract8_9_10_trpo-main\\Style\\Theme\\Color.xaml",
+              "RelativeToolTip": "Style\\Theme\\Color.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-01-23T13:55:06.093Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 43,
+              "Title": "Elements.xaml",
+              "DocumentMoniker": "D:\\\u0422\u0420\u041F\u041E\\pract8_9_10_trpo-main\\Style\\UI\\Elements.xaml",
+              "RelativeDocumentMoniker": "Style\\UI\\Elements.xaml",
+              "ToolTip": "D:\\\u0422\u0420\u041F\u041E\\pract8_9_10_trpo-main\\Style\\UI\\Elements.xaml",
+              "RelativeToolTip": "Style\\UI\\Elements.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-01-23T13:55:06.096Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 45,
+              "Title": "pract8_trpo.csproj",
+              "DocumentMoniker": "D:\\\u0422\u0420\u041F\u041E\\pract8_9_10_trpo-main\\pract8_trpo.csproj",
+              "RelativeDocumentMoniker": "pract8_trpo.csproj",
+              "ToolTip": "D:\\\u0422\u0420\u041F\u041E\\pract8_9_10_trpo-main\\pract8_trpo.csproj",
+              "RelativeToolTip": "pract8_trpo.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACMAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-01-23T13:55:06.098Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 37,
+              "Title": "Settings.settings",
+              "DocumentMoniker": "D:\\\u0422\u0420\u041F\u041E\\pract8_9_10_trpo-main\\Properties\\Settings.settings",
+              "RelativeDocumentMoniker": "Properties\\Settings.settings",
+              "ToolTip": "D:\\\u0422\u0420\u041F\u041E\\pract8_9_10_trpo-main\\Properties\\Settings.settings",
+              "RelativeToolTip": "Properties\\Settings.settings",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.002767|",
+              "WhenOpened": "2026-01-23T13:55:06.075Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
